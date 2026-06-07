@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Martabak Gemoy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#home" class="brand">
+                <img src="logo.png" alt="Logo Martabak Gemoy" class="logo">
+                Martabak Gemoy
+            </a>
+            <button class="nav-toggle" aria-label="Buka menu">☰</button>
+            <nav class="site-nav">
+                <a href="#home">Beranda</a>
+                <a href="#about">Tentang</a>
+                <a href="#menu">Menu</a>
+                <a href="#guide">Panduan</a>
+                <a href="#cart" class="cart-link">
+                    🛒Keranjang
+                    <span id="cart-badge" class="cart-badge">0</span>
+                </a>
+                <a href="#contact">Kontak</a>
+            </nav>
+            <a href="#admin-login" class="admin-link">Admin</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero section">
+            <div class="container">
+                <div class="hero-split">
+                    <div class="hero-content">
+                        <span class="eyebrow">Martabak Gemoy</span>
+                        <h1>Sentuhan Istimewa Dalam Setiap Gigitan</h1>
+                        <p>Martabak manis & gurih yang lembut, legit, dan selalu fresh setiap hari. Pesan sekarang untuk pengalaman kuliner yang memanjakan lidah.</p>
+                        <div class="hero-actions">
+                            <a href="#menu" class="btn btn-primary">Lihat Menu</a>
+                            <a href="https://wa.me/6281547476406?text=Halo%20Martabak%20Gemoy,%20saya%20ingin%20pesan" class="btn btn-secondary">Pesan via WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="hero-showcase">
+                        <div class="showcase-image">
+                            <img src="logo.png" alt="Logo Martabak Gemoy" class="hero-logo">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section about">
+            <div class="container split-grid">
+                <div>
+                    <h2>Tentang Usaha</h2>
+                    <p>Martabak Gemoy hadir untuk menghadirkan martabak lezat dengan bahan premium, topping melimpah, dan rasa otentik. Kami fokus pada kualitas, dan kenyamanan untuk pelanggan di sekitar area.</p>
+                    <ul class="about-list">
+                        <li>Resep rahasia dengan tekstur lembut</li>
+                        <li>Varian manis dan gurih</li>
+                        <li>Pesanan take away dan antar</li>
+                    </ul>
+                </div>
+                <div class="about-card">
+                    <strong>Alamat:</strong>
+                    <p>Jl. Lanudal, Penfui Timur</p>
+                    <strong>Ready</strong>
+                    <p>Setiap Jumat</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="section menu-section">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Menu Martabak</h2>
+                    <p>Pilih topping favoritmu. 1 box isi 3 potong, harga Rp 12.000 per box.</p>
+                </div>
+                <div class="slideshow-container">
+                    <div class="slideshow">
+                        <img src="gemoy1.jfif" alt="Foto Martabak Gemoy 1">
+                        <img src="gemoy2.jfif" alt="Foto Martabak Gemoy 2">
+                        <img src="gemoy3.jfif" alt="Foto Martabak Gemoy 3">
+                        <img src="gemoy4.jfif" alt="Foto Martabak Gemoy 4">
+                        <img src="gemoy5.jfif" alt="Foto Martabak Gemoy 5">
+                        <img src="gemoy6.jfif" alt="Foto Martabak Gemoy 6">
+                        <img src="gemoy7.jfif" alt="Foto Martabak Gemoy 7">
+                        <img src="gemoy8.jfif" alt="Foto Martabak Gemoy 8">
+                    </div>
+                    <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+                    <button class="next" onclick="changeSlide(1)">&#10095;</button>
+                </div>
+                <div class="menu-info">
+                    <p><strong>Info Box:</strong> Setiap box berisi 3 potong martabak. Topping bisa dipilih berbeda sesuai pesanan.</p>
+                    <p><strong>Harga:</strong> Rp 12.000 / box untuk semua varian topping.</p>
+                </div>
+                <div class="menu-grid">
+                    <article class="menu-card">
+                        <h3>Keju</h3>
+                        <img src="menu-keju.JFIF" alt="Martabak Keju" class="menu-image">
+                        <p>Topping keju leleh yang melimpah, cocok untuk pecinta keju.</p>
+                        <div class="menu-actions">
+                            <button class="btn-select-variant" data-menu="Keju"></button>
+                            <span class="price">Rp 12.000 / box</span>
+                        </div>
+                    </article>
+                    <article class="menu-card">
+                        <h3>Coklat</h3>
+                        <img src="menu-coklat.jfif" alt="Martabak Coklat" class="menu-image">
+                        <p>Coklat cair premium dengan rasa manis sempurna.</p>
+                        <div class="menu-actions">
+                            <button class="btn-select-variant" data-menu="Coklat"></button>
+                            <span class="price">Rp 12.000 / box</span>
+                        </div>
+                    </article>
+                    <article class="menu-card">
+                        <h3>Oreo</h3>
+                        <img src="menu-oreo.JFIF" alt="Martabak Oreo" class="menu-image">
+                        <p>Krim oreo dengan potongan biskuit crunchy.</p>
+                        <div class="menu-actions">
+                            <button class="btn-select-variant" data-menu="Oreo"></button>
+                            <span class="price">Rp 12.000 / box</span>
+                        </div>
+                    </article>
+                    <article class="menu-card">
+                        <h3>Meses Coklat</h3>
+                        <img src="menu-meses-coklat.jfif" alt="Martabak Meses Coklat" class="menu-image">
+                        <p>Meses coklat renyah yang manis dan lezat.</p>
+                        <button class="btn-select-variant" data-menu="Meses Coklat"></button>
+                        <span class="price">Rp 12.000 / box</span>
+                    </article>
+                    <article class="menu-card">
+                        <h3>Meses Warna Warni</h3>
+                        <p>Meses pelangi yang membuat martabak lebih ceria.</p>
+                        <button class="btn-select-variant" data-menu="Meses Warna Warni"></button>
+                        <span class="price">Rp 12.000 / box</span>
+                    </article>
+                    <article class="menu-card">
+                        <h3>Kacang Tanah</h3>
+                        <img src="menu-kacang.JFIF" alt="Martabak Kacang Tanah" class="menu-image">
+                        <p>Kacang tanah goreng yang gurih dan renyah.</p>
+                        <button class="btn-select-variant" data-menu="Kacang Tanah"></button>
+                        <span class="price">Rp 12.000 / box</span>
+                    </article>
+                    <article class="menu-card">
+                        <h3>Coklat Campur Keju</h3>
+                        <img src="menu-coklat-keju.jfif" alt="Martabak Coklat Keju" class="menu-image">
+                        <p>Kombinasi coklat dan keju untuk rasa yang lebih kaya.</p>
+                        <button class="btn-select-variant" data-menu="Coklat Campur Keju"></button>
+                        <span class="price">Rp 12.000 / box</span>
+                    </article>
+                    <article class="menu-card">
+                        <h3>Meses Coklat Campur Keju</h3>
+                        <img src="menu-meses-keju.jfif" alt="Martabak Meses Keju" class="menu-image">
+                        <p>Meses coklat dengan keju leleh yang creamy.</p>
+                        <button class="btn-select-variant" data-menu="Meses Coklat Campur Keju"></button>
+                        <span class="price">Rp 12.000 / box</span>
+                    </article>
+                    <article class="menu-card">
+                        <h3>Meses Coklat Campur Kacang</h3>
+                        <img src="menu-meses-kacang.JFIF" alt="Martabak Meses Kacang" class="menu-image">
+                        <p>Meses coklat dengan kacang tanah untuk tekstur ganda.</p>
+                        <button class="btn-select-variant" data-menu="Meses Coklat Campur Kacang"></button>
+                        <span class="price">Rp 12.000 / box</span>
+                    </article>
+                    <article class="menu-card">
+                        <h3>Oreo Campur Kacang</h3>
+                        <img src="menu-oreo-kacang.jfif" alt="Martabak Oreo Kacang" class="menu-image">
+                        <p>Oreo dengan kacang tanah untuk tekstur ganda.</p>
+                        <button class="btn-select-variant" data-menu="Oreo Campur Kacang"></button>
+                        <span class="price">Rp 12.000 / box</span>
+                    </article>
+                    <article class="menu-card">
+                        <h3>Oreo Campur Meses Coklat</h3>
+                        <img src="menu-oreo-meses.jfif" alt="Martabak Oreo Meses" class="menu-image">
+                        <p>Oreo dengan Meses Coklat untuk tekstur ganda.</p>
+                        <button class="btn-select-variant" data-menu="Oreo Campur Meses Coklat"></button>
+                        <span class="price">Rp 12.000 / box</span>
+                    </article>
+                    <article class="menu-card">
+                        <h3>Oreo Campur Keju</h3>
+                        <img src="menu-oreo-keju.jfif" alt="Martabak Oreo Keju" class="menu-image">
+                        <p>Oreo dengan keju untuk rasa crunchy dan creamy.</p>
+                        <button class="btn-select-variant" data-menu="Oreo Campur Keju"></button>
+                        <span class="price">Rp 12.000 / box</span>
+                    </article>
+                </div>
+
+                <p class="menu-note">* Tekan tombol bulat pada setiap item untuk memilih topping. Pilih maksimal 3 varian untuk 1 box.</p>
+            </div>
+        </section>
+
+        <section id="guide" class="section guide-section">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Cara Order Mudah</h2>
+                    <p>Proses pemesanan yang simpel dan cepat untuk kenyamanan Anda.</p>
+                </div>
+
+                <div class="guide-grid">
+                    <article class="guide-card">
+                        <div class="guide-number">1</div>
+                        <h3>Pilih Produk</h3>
+                        <p>Lihat koleksi produk kami dan pilih varian martabak yang paling Anda suka.</p>
+                    </article>
+
+                    <article class="guide-card">
+                        <div class="guide-number">2</div>
+                        <h3>Chat WhatsApp</h3>
+                        <p>Hubungi kami via WhatsApp untuk konfirmasi pesanan dan detail produk.</p>
+                    </article>
+
+                    <article class="guide-card">
+                        <div class="guide-number">3</div>
+                        <h3>Pembayaran</h3>
+                        <p>Transfer biaya terlebih dahulu atau bayar setelah barang diterima (cash on delivery).</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="cart" class="section cart-section hidden">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">Keranjang</span>
+                    <h2>Keranjang Belanja</h2>
+                    <p>Berikut isi keranjang dan data pengiriman. Kembali ke menu untuk memilih lebih banyak varian.</p>
+                </div>
+                <div class="cart-layout">
+                    <div class="cart-panel cart-items-panel">
+                        <div class="cart-customer-card">
+                            <h3>Data Pembeli</h3>
+                            <div class="form-group">
+                                <label for="customer-name">Nama Lengkap</label>
+                                <input id="customer-name" type="text" placeholder="Nama lengkap">
+                            </div>
+                            <div class="form-group">
+                                <label for="customer-phone">No. HP / WhatsApp</label>
+                                <input id="customer-phone" type="tel" placeholder="62xxxxxxxxx">
+                            </div>
+                            <div class="form-group">
+                                <label for="customer-address">Alamat</label>
+                                <textarea id="customer-address" rows="3" placeholder="Alamat pengiriman"></textarea>
+                            </div>
+                        </div>
+                        <h3>Isi Keranjang</h3>
+                        <div id="cart-items" class="cart-items"></div>
+                        <div class="cart-summary">
+                            <div class="cart-summary-row">
+                                <span>Total Box</span>
+                                <strong id="cart-box-count">0</strong>
+                            </div>
+                            <div class="cart-summary-row">
+                                <span>Total Harga</span>
+                                <strong id="cart-total-price">Rp 0</strong>
+                            </div>
+                            <button id="checkout-btn" class="btn btn-secondary" disabled>Pesan via WhatsApp</button>
+                        </div>
+                    </div>
+                    <div class="cart-panel cart-history-panel">
+                        <div class="history-header">
+                            <div>
+                                <h3>Riwayat Pemesanan</h3>
+                                <p class="history-note">Riwayat pesanan tersimpan otomatis di browser setelah checkout.</p>
+                            </div>
+                            <button id="clear-history-btn" class="btn btn-secondary btn-small">Hapus Riwayat</button>
+                        </div>
+                        <div id="order-history" class="order-history"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="admin-login" class="section admin-section hidden">
+            <div class="container admin-card admin-login-card">
+                <img src="logo.png" alt="Logo Martabak Gemoy" class="admin-logo">
+                <h2>Martabak Gemoy</h2>
+                <p class="admin-subtitle">Masuk sebagai admin untuk melihat daftar pemesanan per tanggal.</p>
+                <div class="admin-form">
+                    <div class="form-group">
+                        <label for="admin-username">Username</label>
+                        <input id="admin-username" type="text" >
+                    </div>
+                    <div class="form-group">
+                        <label for="admin-password">Password</label>
+                        <input id="admin-password" type="password" >
+                    </div>
+                    <button id="admin-login-btn" class="btn btn-primary">Login Admin</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="admin-dashboard" class="section admin-section hidden">
+            <div class="container admin-card admin-dashboard-card">
+                <div class="admin-dashboard-header">
+                    <img src="logo.png" alt="Logo Martabak Gemoy" class="admin-logo">
+                    <div>
+                        <h2>Martabak Gemoy</h2>
+                        <p class="admin-welcome">Dashboard Admin</p>
+                    </div>
+                    <button id="admin-logout-btn" class="btn btn-secondary btn-small">Logout</button>
+                </div>
+                <div class="admin-tabs">
+                    <button class="admin-tab active" data-tab="orders">
+                        Riwayat Pesanan
+                    </button>
+
+                    <button class="admin-tab" data-tab="variants">
+                        Kelola Varian
+                    </button>
+                </div>
+
+                <!-- TAB RIWAYAT PESANAN -->
+                <div id="orders-tab-content">
+                
+                    <div class="admin-stats">
+                        <div class="admin-stat-card">
+                            <strong id="admin-order-count">0</strong>
+                            <span>Total Pesanan</span>
+                        </div>
+                    </div>
+
+                    <div class="admin-history" id="admin-order-groups"></div>
+
+                </div>
+                
+                <!-- TAB KELOLA VARIAN -->
+                <div id="variants-tab-content" class="hidden">
+                        <div class="admin-menu-management">
+                            <h3>Manajemen Varian Martabak</h3>
+
+                            <div class="admin-menu-form">
+                                <input type="text" id="new-variant-name" placeholder="Nama Varian">
+
+                                <input type="text" id="new-variant-desc" placeholder="Deskripsi Varian">
+
+                                <button id="add-variant-btn" class="btn btn-primary">
+                                    Tambah Varian
+                                </button>
+                            </div>
+
+                            <div id="admin-variant-list"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <div class="container contact-container">
+                <div class="contact-column">
+                    <h4>Martabak Gemoy</h4>
+                    <p>Martabak manis & gurih dengan kualitas terbaik. Pesan sekarang dan rasakan perbedaannya. Kami siap melayani dengan sepenuh hati.</p>
+                </div>
+
+                <div class="contact-column">
+                    <h4>Menu</h4>
+                    <ul class="contact-links">
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#guide">Panduan</a></li>
+                        <li><a href="#about">Tentang</a></li>
+                    </ul>
+                </div>
+
+                <div class="contact-column">
+                    <h4>Hubungi Kami</h4>
+                    <div class="contact-info">
+                        <p><a href="https://wa.me/6281547476406?text=Halo%20Martabak%20Gemoy,%20saya%20ingin%20memesan">📱 +62 815-4747-6406</a></p>
+                        <p>📧 martabakgemoy@gmail.com</p>
+                        <p>📍 Jl. Lanudal, Penfui Timur</p>
+                    </div>
+                </div>
+
+                <div class="contact-column">
+                    <h4>Follow Kami</h4>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/martabak.gemoyy/" target="_blank" rel="noopener noreferrer" class="social-icon">📷</a>
+                        <a href="https://wa.me/6281547476406?text=Halo%20Martabak%20Gemoy,%20saya%20ingin%20memesan" class="social-icon">💬</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2026 Martabak Gemoy. Semua hak cipta dilindungi.</p>
+            <p>Ikuti kami di <a href="https://www.instagram.com/martabak.gemoyy/" target="_blank" rel="noopener noreferrer">Instagram</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
